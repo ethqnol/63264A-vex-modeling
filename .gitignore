@@ -1,0 +1,21 @@
+# environments & tooling
+.pixi/*
+!.pixi/config.toml
+.agents
+
+# secrets
+.env
+.env.*
+
+# raw scraped data & model artifacts
+/override/
+/pushback/
+/models/
+/data/features/
+
+# logs, caches & OS files
+*.log
+*.tmp
+__pycache__/
+*.py[cod]
+.DS_Store
